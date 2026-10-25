@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+
+/* Header Section */
+header {
+    margin: 15px 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+#myPicture img {
+    height: 100px;
+    width: 100px;
+    border: 3px solid rgb(173, 173, 173);
+    border-radius: 50%;
+    margin-right: 20px;
+    object-fit: cover;
+}
+
+.hr {
+    margin: 0 3%;
+}
+
+
+/* Contact Section */
+#contact {
+    margin: 5px 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#location {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+}
+
+#location img {
+    height: 15px;
+}
+
+#location a {
+    font-size: 10px;
+}
+
+#email {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+}
+
+#email img {
+    height: 15px;
+}
+
+#email a {
+    font-size: 10px;
+}
+
+#phone {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+}
+
+#phone img {
+    height: 15px;
+}
+
+#phone a {
+    font-size: 10px;
+}
+
+#portfolio {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+}
+
+#portfolio img {
+    height: 15px;
+}
+
+#portfolio a {
+    font-size: 10px;
+}
+
+#github {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+}
+
+#github img {
+    height: 15px;
+}
+
+#github a {
+    font-size: 10px;
+}
+
+#linkedin {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+}
+
+#linkedin img {
+    height: 15px;
+}
+
+#linkedin a {
+    font-size: 10px;
+}
+
+
+/* Professional Summary Section */
+#proSummary {
+    margin: 10px 3%;
+}
+
+
+/* Skill Section */
+#skill {
+    margin: 10px 3%;
+}
+
+
+/* Experience Section */
+#Experience {
+    margin: 10px 3%;
+}
+
+#Experience p {
+    margin: 5px 0;
+}
+
+
+/* Education Section */
+#education {
+    margin: 10px 3%;
+}
